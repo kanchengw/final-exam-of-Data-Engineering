@@ -1,0 +1,4 @@
+{"value":"{\"sensor\":\"humidity\",\"value\":66.0,\"unit\":\"%\",\"timestamp\":\"2026-05-19T01:53:17.480920Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"humidity\",\"value\":54.77,\"unit\":\"%\",\"timestamp\":\"2026-05-19T01:53:18.024380Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"humidity\",\"value\":60.39,\"unit\":\"%\",\"timestamp\":\"2026-05-19T01:53:18.243480Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"humidity\",\"value\":96.02,\"unit\":\"%\",\"timestamp\":\"2026-05-19T01:53:18.351850Z\",\"source\":\"siteA\",\"anomaly\":true,\"is_anomaly\":true}"}

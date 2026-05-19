@@ -1,0 +1,5 @@
+{"value":"{\"sensor\":\"temperature\",\"value\":27.62,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:15.516314Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":20.81,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:15.735412Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1026.86,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:16.062542Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":18.99,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:16.171483Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1038.89,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:16.388722Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":true}"}

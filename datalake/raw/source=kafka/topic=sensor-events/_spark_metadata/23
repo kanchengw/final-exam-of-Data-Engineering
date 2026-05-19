@@ -1,0 +1,2 @@
+v1
+{"path":"file:///tmp/datalake/raw/source=kafka/topic=sensor-events/year=2026/month=5/day=19/hour=2/part-00000-0930d65c-6486-42b8-8095-1fd581d38edb.c000.json","size":169,"isDir":false,"modificationTime":1779157322229,"blockReplication":1,"blockSize":33554432,"action":"add"}

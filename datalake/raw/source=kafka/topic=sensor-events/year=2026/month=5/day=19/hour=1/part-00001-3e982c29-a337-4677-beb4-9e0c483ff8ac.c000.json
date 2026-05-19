@@ -1,0 +1,3 @@
+{"value":"{\"sensor\":\"pressure\",\"value\":971.31,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:16.937373Z\",\"source\":\"siteA\",\"anomaly\":true,\"is_anomaly\":true}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1020.14,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:17.155225Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":38.82,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:17.264331Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":true}"}

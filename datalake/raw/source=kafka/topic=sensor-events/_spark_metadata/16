@@ -1,0 +1,3 @@
+v1
+{"path":"file:///tmp/datalake/raw/source=kafka/topic=sensor-events/year=2026/month=5/day=19/hour=1/part-00000-dd78f5d4-3aa6-49d4-86ca-2da481187c6e.c000.json","size":175,"isDir":false,"modificationTime":1779155606196,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///tmp/datalake/raw/source=kafka/topic=sensor-events/year=2026/month=5/day=19/hour=1/part-00001-dd7f3ccb-2c31-40a6-86c6-31bd86779465.c000.json","size":1601,"isDir":false,"modificationTime":1779155606247,"blockReplication":1,"blockSize":33554432,"action":"add"}

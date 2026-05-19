@@ -1,0 +1,2 @@
+v1
+{"path":"file:///tmp/datalake/curated/domain=iot/sensor=temperature/year=2026/month=5/day=19/part-00000-ea450451-bdca-439f-b9ac-4ffff79949a0.c000.snappy.parquet","size":2356,"isDir":false,"modificationTime":1779157322180,"blockReplication":1,"blockSize":33554432,"action":"add"}

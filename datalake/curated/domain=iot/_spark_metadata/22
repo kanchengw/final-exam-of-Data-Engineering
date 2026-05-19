@@ -1,0 +1,2 @@
+v1
+{"path":"file:///tmp/datalake/curated/domain=iot/sensor=pressure/year=2026/month=5/day=19/part-00000-3ed9bd8f-2c89-4f1c-87f8-853e96826dec.c000.snappy.parquet","size":2421,"isDir":false,"modificationTime":1779155612524,"blockReplication":1,"blockSize":33554432,"action":"add"}

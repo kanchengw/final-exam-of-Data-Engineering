@@ -1,0 +1,2 @@
+v1
+{"path":"file:///tmp/datalake/curated/domain=iot/sensor=humidity/year=2026/month=5/day=19/part-00000-7abed0de-d2fb-4b1d-b6a1-b0ad9c4ac840.c000.snappy.parquet","size":2407,"isDir":false,"modificationTime":1779155591152,"blockReplication":1,"blockSize":33554432,"action":"add"}

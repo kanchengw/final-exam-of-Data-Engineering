@@ -1,0 +1,4 @@
+v1
+{"path":"file:///tmp/datalake/curated/domain=iot/sensor=humidity/year=2026/month=5/day=19/part-00000-193bc3fa-0c5f-4b88-a886-e71efc7c5ec3.c000.snappy.parquet","size":2427,"isDir":false,"modificationTime":1779155607176,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///tmp/datalake/curated/domain=iot/sensor=pressure/year=2026/month=5/day=19/part-00001-b68fcd21-8700-447c-901a-3bd8db4927bc.c000.snappy.parquet","size":2572,"isDir":false,"modificationTime":1779155606977,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///tmp/datalake/curated/domain=iot/sensor=temperature/year=2026/month=5/day=19/part-00001-ebe5a353-331d-4f3a-b39f-2c93a0b65df8.c000.snappy.parquet","size":2426,"isDir":false,"modificationTime":1779155607111,"blockReplication":1,"blockSize":33554432,"action":"add"}

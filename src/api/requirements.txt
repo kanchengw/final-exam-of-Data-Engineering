@@ -1,0 +1,4 @@
+flask==3.0.0
+kafka-python-ng==2.2.0
+pandas==2.1.4
+pyarrow==15.0.0

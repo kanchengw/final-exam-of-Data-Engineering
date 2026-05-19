@@ -1,0 +1,9 @@
+{"value":"{\"sensor\":\"temperature\",\"value\":37.9,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:24.459079Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":true}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":21.04,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:24.568002Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1021.45,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:24.676292Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":40.39,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:24.785088Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":true}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1015.52,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:24.894405Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":16.03,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:25.112683Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1031.8,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:25.222217Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":true}"}
+{"value":"{\"sensor\":\"pressure\",\"value\":1012.95,\"unit\":\"hPa\",\"timestamp\":\"2026-05-19T01:53:25.332705Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"temperature\",\"value\":33.49,\"unit\":\"C\",\"timestamp\":\"2026-05-19T01:53:25.441846Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}

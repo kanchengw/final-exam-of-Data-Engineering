@@ -1,0 +1,2 @@
+{"value":"{\"sensor\":\"humidity\",\"value\":79.76,\"unit\":\"%\",\"timestamp\":\"2026-05-19T01:53:28.720039Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
+{"value":"{\"sensor\":\"humidity\",\"value\":86.02,\"unit\":\"%\",\"timestamp\":\"2026-05-19T01:53:29.479800Z\",\"source\":\"siteA\",\"anomaly\":false,\"is_anomaly\":false}"}
